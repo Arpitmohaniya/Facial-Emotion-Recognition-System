@@ -1,0 +1,7 @@
+numpy
+opencv-python
+tensorflow>=2.10
+matplotlib
+scikit-learn
+h5py
+jsonschema 
