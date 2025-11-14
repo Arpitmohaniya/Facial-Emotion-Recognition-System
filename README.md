@@ -62,35 +62,33 @@ Facial-Emotion-Recognition-System
 └── README.md
 
 🛠️ Installation
-1️⃣ Clone the repository
-git clone https://github.com/yourusername/Facial-Emotion-Recognition-System.git
+1️⃣ Clone the Repository
+git clone https://github.com/Arpitmohaniya/Facial-Emotion-Recognition-System.git
 cd Facial-Emotion-Recognition-System
 
-2️⃣ Create and activate virtual environment
+2️⃣ Create & Activate Virtual Environment
 python3 -m venv venv
 source venv/bin/activate
 
-3️⃣ Install dependencies
+3️⃣ Install Dependencies
 pip install -r requirements.txt
 
 🧠 Training the Model
 
-Run:
+Run the training script:
 
 python3 train_model.py
 
 
-Training output includes:
+This will:
 
-Training accuracy
+Train the model
 
-Validation accuracy
+Save weights to models/model.h5
 
-Saved model → models/model.h5
+Save label map to models/label_map.json
 
-Saved emotion labels → models/label_map.json
-
-🖼️ Predict Emotion from an Image
+🖼️ Predict Emotion from Image
 python3 predict_image.py --image path_to_image.jpg
 
 
@@ -102,64 +100,49 @@ Predicted Emotion: Happy
 python3 detect_emotion.py
 
 
-A window opens showing live video + predicted emotion on your face.
+A live window opens with emotion predictions on your face.
 
 ⚡ Optimizations Included
 
-MobileNetV2 for faster training
+MobileNetV2-based fast training
 
 Data augmentation
 
 Batch normalization
 
-Dropout layers
+Dropout regularization
 
-Efficient grayscale → RGB conversion
+Efficient gray → RGB conversion
 
-Adjustable epochs and batch sizes
-
-📦 Dataset
-
-This project works with any dataset structured as:
-
-dataset/train/<emotion_name>/*.jpg  
-dataset/val/<emotion_name>/*.jpg
-
-
-Common recommended datasets:
-
-FER2013
-
-Custom grayscale datasets
+Reduced epochs for faster training
 
 🧪 Results
 
-(Example — update with your accuracy after training)
+(Update these after training your model)
 
-Metric	Score
+Metric	Value
 Training Accuracy	82%
 Validation Accuracy	77%
 Loss	0.65
-💡 Future Enhancements
+💡 Future Improvements
 
-Add GUI interface
+Add GUI (Tkinter / PyQt / Streamlit)
 
-Deploy using Flask or FastAPI
+Deploy using Flask/FastAPI
 
-Add age/gender recognition
+Add age & gender detection
 
-Use TensorRT or ONNX for faster inference
+Optimize model with ONNX / TensorRT
 
 🤝 Contributing
 
 Pull requests are welcome!
-If you're improving model accuracy or adding new features, feel free to contribute.
+If you want to add improvements, feel free to contribute.
 
 📜 License
 
 This project is licensed under the MIT License.
-You are free to use it in academic projects and research.
 
-⭐ Don’t forget to star the repo if you find it helpful!
+⭐ If you like this project, please star the repository!
 
-Your support motivates future improvements 😊
+Your support motivates more open-source contributions 😊
